@@ -40,7 +40,7 @@ interface DocumentProps {
   title?: string
 }
 
-function Document({ children, title = 'App title' }: DocumentProps) {
+function Document({ children, title: _title = 'App title' }: DocumentProps) {
   function getColorMode(cookies: string) {
     if (!cookies) return void 0
     const match = cookies.match(new RegExp(`(^| )${CHAKRA_COOKIE_COLOR_KEY}=([^;]+)`))
