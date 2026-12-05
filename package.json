@@ -40,7 +40,41 @@
     "vite": "^6.0.7",
     "vite-tsconfig-paths": "^5.1.4"
   },
+  "resolutions": {
+    "@remix-run/react/**/react-router": "^6.30.6",
+    "@remix-run/react/**/react-router-dom": "^6.30.6",
+    "@remix-run/react/**/@remix-run/router": "^1.23.4",
+    "@remix-run/node/**/@remix-run/router": "^1.23.4",
+    "@remix-run/serve/**/@remix-run/router": "^1.23.4",
+    "@remix-run/dev/**/@remix-run/router": "^1.23.4",
+    "@remix-run/dev/**/esbuild": "^0.25.0",
+    "@remix-run/dev/**/estree-util-value-to-estree": "^3.3.3",
+    "@remix-run/dev/**/tar": "^8.0.2",
+    "@remix-run/dev/**/toml": "^5.0.1",
+    "@remix-run/dev/**/vite": "^6.4.6"
+  },
+  "overrides": {
+    "@remix-run/react": {
+      "react-router": "^6.30.6",
+      "react-router-dom": "^6.30.6",
+      "@remix-run/router": "^1.23.4"
+    },
+    "@remix-run/node": {
+      "@remix-run/router": "^1.23.4"
+    },
+    "@remix-run/serve": {
+      "@remix-run/router": "^1.23.4"
+    },
+    "@remix-run/dev": {
+      "@remix-run/router": "^1.23.4",
+      "esbuild": "^0.25.0",
+      "estree-util-value-to-estree": "^3.3.3",
+      "tar": "^8.0.2",
+      "toml": "^5.0.1",
+      "vite": "^6.4.6"
+    }
+  },
   "engines": {
-    "node": ">=18.0.0"
+    "node": "^22.13.0 || >=24"
   }
 }
