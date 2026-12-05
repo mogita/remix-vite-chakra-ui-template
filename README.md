@@ -1,3 +1,5 @@
+> **Note:** This repository is archived and no longer maintained. Remix v2 is end of life. For React Router with Chakra UI, start from Chakra's official [React Router example](https://github.com/chakra-ui/chakra-ui/tree/main/sandbox/react-router).
+
 # Remix + Vite + Chakra UI Template
 
 To create a new Remix project with this template:
