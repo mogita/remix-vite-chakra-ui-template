@@ -40,6 +40,17 @@
     "vite": "^6.0.7",
     "vite-tsconfig-paths": "^5.1.4"
   },
+  "resolutions": {
+    "@remix-run/router": "1.23.4",
+    "react-router": "6.30.6",
+    "react-router-dom": "6.30.6",
+    "toml": "^5.0.1",
+    "estree-util-value-to-estree": "^3.3.3",
+    "tar": "^8.0.2",
+    "@remix-run/dev/esbuild": "^0.25.0",
+    "@remix-run/dev/@vanilla-extract/integration/esbuild": "^0.25.0",
+    "@remix-run/dev/@vanilla-extract/integration/**/vite": "^6.4.6"
+  },
   "engines": {
     "node": ">=18.0.0"
   }
